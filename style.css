@@ -1,0 +1,109 @@
+hr {
+    height: 1px;
+    border: none;
+    border-top: 1px hsla(32, 10%, 34%, 0.164) solid;
+}
+body {
+    color: hsl(24, 5%, 18%);
+    font-weight: 400;
+    margin: 0;
+    background-color: hsl(30, 54%,99%);
+    max-width: 400px;
+    margin: auto;
+    img {
+        display: block;
+        width: 100%;
+    }
+}
+
+@media (min-width:400px ) {
+    body {
+        margin-block: 5rem;
+        background-color: hsl(30, 54%, 90%);
+        img {
+            border-radius: 1rem;
+        }
+
+    }
+    
+}
+main {
+    padding-inline: 1rem;
+background-color: white;
+     h1 {
+         color: hsl(24, 5%, 18%);
+    }
+
+    .prepTime { 
+         background-color:hsl(332, 51%, 92%);
+         border-radius: .5rem;
+         margin-top: 2rem;
+         margin-left: .2rem;
+         padding: 1rem .9rem;
+         padding-bottom: .2rem;
+
+         h2 {
+            padding: 0;
+            margin: 0;
+            color:hsl(332, 51%, 32%) ;
+         }
+
+         ul {
+            padding-left: 1rem;
+         }
+
+         li {
+            padding-left: 1rem;
+            padding-bottom: .5rem;
+         width: 22ch;
+
+         }
+
+         strong {
+            font-weight: 600;
+         }
+
+
+    }
+
+     .section {
+        h2 {
+            color: hsl(14, 45%, 36%);
+        }
+
+        ul {
+            padding-left: 1.2rem;
+            
+            li {
+                padding-left: 1.4rem;
+            }
+        }
+
+        ol {
+            padding-left: 1.5rem;
+            li {
+                padding-left: 1rem;
+                padding-bottom: .7rem;
+            }
+        }
+     }
+
+     .nutrision {
+      width: 35ch;
+      padding-left: .4rem;
+
+       h2 {
+        margin-bottom: 1.6rem;
+       }
+       table {
+        border-spacing: 4rem 2rem;
+        text-align: left;
+       } 
+      
+
+    }
+      table th:nth-child(2)    {
+        color: hsl(14, 45%, 36%);
+      }
+}
+
